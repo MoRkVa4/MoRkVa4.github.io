@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#273f75">
+  <meta name="description" content="Актуальное расписание занятий TIUE по учебным группам.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./static/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./static/icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Расписание TIUE</title>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="header-top">
+        <div class="brand"><span class="brand-mark" aria-hidden="true">T</span><span>TIUE · STUDENT</span></div>
+        <div class="header-actions">
+          <a class="contact-link" href="https://t.me/morkva_aa" target="_blank" rel="noopener noreferrer" aria-label="Связаться с администратором" title="Связаться с администратором">
+            <span class="contact-icon" aria-hidden="true">↗</span>
+            <span class="contact-label-full">Связаться с администратором</span>
+            <span class="contact-label-compact">Администратор</span>
+          </a>
+          <button class="install-button" id="install-button" type="button" hidden>Установить</button>
+        </div>
+      </div>
+      <div class="hero">
+        <p class="eyebrow">Ваш учебный день</p>
+        <h1>Расписание занятий</h1>
+        <p>Всё важное о занятиях вашей группы — в одном месте.</p>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="toolbar" aria-label="Выбор учебной группы">
+      <span class="toolbar-icon" aria-hidden="true">▦</span>
+      <label for="group-select">Учебная группа
+        <select id="group-select" aria-label="Выберите учебную группу"></select>
+      </label>
+      <button class="calendar-button" id="calendar-button" type="button">Добавить в календарь (.ics)</button>
+    </section>
+    <section class="student-tools" aria-label="Быстрый доступ к расписанию">
+      <article class="next-class" aria-live="polite">
+        <p class="tool-eyebrow">Следующая пара</p>
+        <p class="next-title" id="next-title">Загружаем расписание…</p>
+        <p class="next-detail" id="next-detail"></p>
+      </article>
+      <label class="search-box" for="schedule-search">
+        <span aria-hidden="true">⌕</span>
+        <input id="schedule-search" type="search" placeholder="Предмет, преподаватель или аудитория" autocomplete="off">
+      </label>
+    </section>
+    <p class="connection-status" id="connection-status" role="status" aria-live="polite" hidden></p>
+    <p class="version" id="version" aria-live="polite">Загрузка расписания…</p>
+    <nav id="days" aria-label="Дни недели">
+      <button class="today-button" id="today-button" type="button" aria-pressed="false">Сегодня</button>
+    </nav>
+    <section class="lessons" id="lessons" aria-live="polite"></section>
+    <footer>Источник расписания: <a href="https://tiue.edupage.org/timetable/" target="_blank" rel="noopener noreferrer">TIUE EduPage</a></footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>

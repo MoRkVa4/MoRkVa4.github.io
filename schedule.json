@@ -1,0 +1,6112 @@
+{
+  "timetable": "Заочные_07-19_декабрь (06. 12. 2026 - 31. 01. 2027)",
+  "groups": [
+    {
+      "id": "*33",
+      "name": "EB-25-01"
+    },
+    {
+      "id": "*1",
+      "name": "EB-26-01"
+    },
+    {
+      "id": "*50",
+      "name": "EI-24-01"
+    },
+    {
+      "id": "*2",
+      "name": "IFP-26-01"
+    },
+    {
+      "id": "*58",
+      "name": "MRA-26-01"
+    },
+    {
+      "id": "*77",
+      "name": "MRM-25-01"
+    },
+    {
+      "id": "*59",
+      "name": "MRM-26-01"
+    },
+    {
+      "id": "*60",
+      "name": "MRM-26-02"
+    },
+    {
+      "id": "*61",
+      "name": "MRT-26-01"
+    },
+    {
+      "id": "*78",
+      "name": "MUA-25-01"
+    },
+    {
+      "id": "*62",
+      "name": "MUA-26-01"
+    },
+    {
+      "id": "*79",
+      "name": "MUD-25-01"
+    },
+    {
+      "id": "*63",
+      "name": "MUD-26-01"
+    },
+    {
+      "id": "*80",
+      "name": "MUM-25-01"
+    },
+    {
+      "id": "*81",
+      "name": "MUM-25-02"
+    },
+    {
+      "id": "*82",
+      "name": "MUM-25-03"
+    },
+    {
+      "id": "*64",
+      "name": "MUM-26-01"
+    },
+    {
+      "id": "*65",
+      "name": "MUM-26-02"
+    },
+    {
+      "id": "*66",
+      "name": "MUM-26-03"
+    },
+    {
+      "id": "*67",
+      "name": "MUM-26-04"
+    },
+    {
+      "id": "*68",
+      "name": "MUM-26-05"
+    },
+    {
+      "id": "*69",
+      "name": "MUM-26-06"
+    },
+    {
+      "id": "*70",
+      "name": "MUM-26-07"
+    },
+    {
+      "id": "*71",
+      "name": "MUM-26-08"
+    },
+    {
+      "id": "*83",
+      "name": "MUT-25-01"
+    },
+    {
+      "id": "*84",
+      "name": "MUT-25-02"
+    },
+    {
+      "id": "*72",
+      "name": "MUT-26-01"
+    },
+    {
+      "id": "*73",
+      "name": "MUT-26-02"
+    },
+    {
+      "id": "*74",
+      "name": "MUT-26-03"
+    },
+    {
+      "id": "*75",
+      "name": "MUT-26-04"
+    },
+    {
+      "id": "*76",
+      "name": "MUT-26-05"
+    },
+    {
+      "id": "*34",
+      "name": "RA-25-01"
+    },
+    {
+      "id": "*3",
+      "name": "RA-26-01"
+    },
+    {
+      "id": "*4",
+      "name": "RA-26-02"
+    },
+    {
+      "id": "*51",
+      "name": "RB-24-01"
+    },
+    {
+      "id": "*35",
+      "name": "RB-25-01"
+    },
+    {
+      "id": "*5",
+      "name": "RB-26-01"
+    },
+    {
+      "id": "*6",
+      "name": "RB-26-02"
+    },
+    {
+      "id": "*7",
+      "name": "RB-26-03"
+    },
+    {
+      "id": "*85",
+      "name": "RBZ-23-01"
+    },
+    {
+      "id": "*52",
+      "name": "RC-24-01"
+    },
+    {
+      "id": "*36",
+      "name": "RC-25-01"
+    },
+    {
+      "id": "*37",
+      "name": "RC-25-02"
+    },
+    {
+      "id": "*8",
+      "name": "RC-26-01"
+    },
+    {
+      "id": "*9",
+      "name": "RC-26-02"
+    },
+    {
+      "id": "*10",
+      "name": "RC-26-03"
+    },
+    {
+      "id": "*11",
+      "name": "RC-26-04"
+    },
+    {
+      "id": "*38",
+      "name": "RE-25-01"
+    },
+    {
+      "id": "*53",
+      "name": "RI-24-01"
+    },
+    {
+      "id": "*39",
+      "name": "RI-25-01"
+    },
+    {
+      "id": "*12",
+      "name": "RI-26-01"
+    },
+    {
+      "id": "*13",
+      "name": "RI-26-02"
+    },
+    {
+      "id": "*86",
+      "name": "RIZ-23-01"
+    },
+    {
+      "id": "*54",
+      "name": "RP-24-01"
+    },
+    {
+      "id": "*40",
+      "name": "RP-25-01"
+    },
+    {
+      "id": "*14",
+      "name": "RP-26-01"
+    },
+    {
+      "id": "*15",
+      "name": "RP-26-02"
+    },
+    {
+      "id": "*16",
+      "name": "RP-26-03"
+    },
+    {
+      "id": "*55",
+      "name": "UA-24-01"
+    },
+    {
+      "id": "*41",
+      "name": "UA-25-01"
+    },
+    {
+      "id": "*17",
+      "name": "UA-26-01"
+    },
+    {
+      "id": "*18",
+      "name": "UA-26-02"
+    },
+    {
+      "id": "*42",
+      "name": "UB-25-01"
+    },
+    {
+      "id": "*19",
+      "name": "UB-26-01"
+    },
+    {
+      "id": "*20",
+      "name": "UB-26-02"
+    },
+    {
+      "id": "*87",
+      "name": "UBZ-23-01"
+    },
+    {
+      "id": "*43",
+      "name": "UC-25-01"
+    },
+    {
+      "id": "*44",
+      "name": "UC-25-02"
+    },
+    {
+      "id": "*45",
+      "name": "UC-25-03"
+    },
+    {
+      "id": "*46",
+      "name": "UC-25-04"
+    },
+    {
+      "id": "*21",
+      "name": "UC-26-01"
+    },
+    {
+      "id": "*22",
+      "name": "UC-26-02"
+    },
+    {
+      "id": "*23",
+      "name": "UC-26-03"
+    },
+    {
+      "id": "*24",
+      "name": "UC-26-04"
+    },
+    {
+      "id": "*25",
+      "name": "UC-26-05"
+    },
+    {
+      "id": "*26",
+      "name": "UC-26-06"
+    },
+    {
+      "id": "*56",
+      "name": "UE-24-01"
+    },
+    {
+      "id": "*57",
+      "name": "UI-24-01"
+    },
+    {
+      "id": "*47",
+      "name": "UI-25-01"
+    },
+    {
+      "id": "*27",
+      "name": "UI-26-01"
+    },
+    {
+      "id": "*28",
+      "name": "UI-26-02"
+    },
+    {
+      "id": "*88",
+      "name": "UIZ-23-01"
+    },
+    {
+      "id": "*48",
+      "name": "UP-25-01"
+    },
+    {
+      "id": "*49",
+      "name": "UP-25-02"
+    },
+    {
+      "id": "*29",
+      "name": "UP-26-01"
+    },
+    {
+      "id": "*30",
+      "name": "UP-26-02"
+    },
+    {
+      "id": "*31",
+      "name": "UP-26-03"
+    },
+    {
+      "id": "*32",
+      "name": "UP-26-04"
+    }
+  ],
+  "days": [
+    "Понедельник",
+    "Вторник",
+    "Среда",
+    "Четверг",
+    "Пятница",
+    "Суббота"
+  ],
+  "schedules": {
+    "*1": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Операционная деятельность бизнеса (лекция)",
+          "teacher": "Aajaz Ahmad",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Академическое письмо (лекция)",
+          "teacher": "Roblwela Noronha",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Деловая коммуникация (семинар)",
+          "teacher": "O'tkir Xoshimov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Деловая коммуникация (лекция)",
+          "teacher": "O'tkir Xoshimov",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Академическое письмо (семинар)",
+          "teacher": "Roblwela Noronha",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Операционная деятельность бизнеса (семинар)",
+          "teacher": "Aajaz Ahmad",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*2": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Академический английский и навыки учебной деятельности (лекция)",
+          "teacher": "Roblwela Noronha",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Академический английский и навыки учебной деятельности (семинар)",
+          "teacher": "Roblwela Noronha",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы информатики (лекция)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы информатики (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*3": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Лекция))",
+          "teacher": "Elena Kim",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Принципы финансового учета (лекция)",
+          "teacher": "Umid Nazarkulov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Принципы финансового учета (семинар)",
+          "teacher": "Umid Nazarkulov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*4": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Лекция))",
+          "teacher": "Elena Kim",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Принципы финансового учета (лекция)",
+          "teacher": "Umid Nazarkulov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Принципы финансового учета (семинар)",
+          "teacher": "Umid Nazarkulov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*5": [
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Лекция))",
+          "teacher": "Elena Kim",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Компьютерные технологии и цифровая грамотность (Семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Хозяйственная деятельность организаций (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Хозяйственная деятельность организаций (лекция)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*6": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Хозяйственная деятельность организаций (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Лекция))",
+          "teacher": "Elena Kim",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Хозяйственная деятельность организаций (лекция)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*7": [
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Лекция))",
+          "teacher": "Elena Kim",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Хозяйственная деятельность организаций (лекция)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Хозяйственная деятельность организаций (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Компьютерные технологии и цифровая грамотность (Семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*8": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы информационной безопасности 10 (лекция)",
+          "teacher": "Elena Kim",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы информационной безопасности 10 (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*9": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы информационной безопасности 10 (лекция)",
+          "teacher": "Elena Kim",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы информационной безопасности 10 (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*10": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы информационной безопасности 10 (лекция)",
+          "teacher": "Elena Kim",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы информационной безопасности 10 (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*11": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы информационной безопасности 10 (лекция)",
+          "teacher": "Elena Kim",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Основы информационной безопасности 10 (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*12": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы разработки программных продуктов (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Основы разработки программных продуктов (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*13": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы разработки программных продуктов (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы разработки программных продуктов (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Bakhtiyor Eshmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*14": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Риторика руссского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика руссского языка (семинар)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*15": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Риторика руссского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика руссского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*16": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Новейшая история Узбекистана (лекция)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Риторика руссского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Новейшая история Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Зарнигор Донобоева",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Риторика руссского языка (семинар)",
+          "teacher": "Зарнигор Донобоева",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*17": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Muhammad Subhonov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Принципы финансового учета (лекция)",
+          "teacher": "Gulsanam Boyqo'ziyeva",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Принципы финансового учета (семинар)",
+          "teacher": "Gulsanam Boyqo'ziyeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Kompyuter texnologiyalari va raqamli savodxonlik (семинар)",
+          "teacher": "Адиб Жабборов",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Muhammad Subhonov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*18": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Muhammad Subhonov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Адиб Жабборов",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Принципы финансового учета (лекция)",
+          "teacher": "Gulsanam Boyqo'ziyeva",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Принципы финансового учета (семинар)",
+          "teacher": "Gulsanam Boyqo'ziyeva",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Muhammad Subhonov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*19": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Хозяйственная деятельность предприятий (лекция)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Хозяйственная деятельность предприятий (семинар)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Muhammad Subhonov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Мунира Мирзаева",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Muhammad Subhonov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*20": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Хозяйственная деятельность предприятий (лекция)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Хозяйственная деятельность предприятий (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (лекция)",
+          "teacher": "Muhammad Subhonov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы математики (семинар)",
+          "teacher": "Muhammad Subhonov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Мунира Мирзаева",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*21": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*22": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*23": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*24": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*25": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*26": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*27": [
+      [],
+      [],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*28": [
+      [],
+      [],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (лекция)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Информационные технологии и цифровая грамотность (лекция)",
+          "teacher": "Адиб Жабборов",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Математический анализ 1 (семинар)",
+          "teacher": "Jaxongir To'rakulov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Информационные технологии и цифровая грамотность (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*29": [
+      [],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Риторика русского языка (семинар)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*30": [
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Риторика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*31": [
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*32": [
+      [],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Фонетика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Фонетика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Риторика русского языка (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Риторика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*33": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Маркетинг для менеджеров (лекция)",
+          "teacher": "Kozimjon Kasimdjanovich Xasanov",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Бизнес-право для менеджеров (лекция)",
+          "teacher": "Kamola Batirova",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Бизнес-право для менеджеров (семинар)",
+          "teacher": "Kamola Batirova",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Маркетинг для менеджеров (семинар)",
+          "teacher": "Kozimjon Kasimdjanovich Xasanov",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Управление человеческими ресурсами (семинар)",
+          "teacher": "Aajaz Ahmad",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Управление человеческими ресурсами (лекция)",
+          "teacher": "Aajaz Ahmad",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*34": [
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Управленческий учет (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Управленческий учет (лекция)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Финансовый менеджмент (лекция)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Финансовый менеджмент (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство и управление команданми (семинар)",
+          "teacher": "Perviz Mamedov",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Лидерство и управление команданми (лекция)",
+          "teacher": "Perviz Mamedov",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*35": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Управление Проектами (лекция)",
+          "teacher": "Perviz Mamedov",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Управление Проектами (лекция)",
+          "teacher": "Perviz Mamedov",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Управление Проектами (семинар)",
+          "teacher": "Perviz Mamedov",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Управление Проектами (семинар)",
+          "teacher": "Perviz Mamedov",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Управление Проектами (семинар)",
+          "teacher": "Perviz Mamedov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Управление Проектами (семинар)",
+          "teacher": "Perviz Mamedov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Теория вероятностей и математическая статистика (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Теория вероятностей и математическая статистика (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*36": [
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Сети и системы передачи информации (лекция)",
+          "teacher": "Xayitmurod Jabborov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Сети и системы передачи информации (семинар)",
+          "teacher": "Xayitmurod Jabborov",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы баз данных 8-15 неделя (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы баз данных 8-15 неделя (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*37": [
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Сети и системы передачи информации (лекция)",
+          "teacher": "Xayitmurod Jabborov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Сети и системы передачи информации (семинар)",
+          "teacher": "Xayitmurod Jabborov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы баз данных 8-15 неделя (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы баз данных 8-15 неделя (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*38": [
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы национального воспитания (семинар)",
+          "teacher": "Diyora Tursunxodjayeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Образовательная психология (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Компаративистская педагогика (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы национального воспитания (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Компаративистская педагогика (лекция)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Образовательная психология (лекция)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*39": [
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Математические методы в ИТ (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математические методы в ИТ (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Iroda Akhmedova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Веб и мультимедейные технологии (лекция)",
+          "teacher": "Asadbek Ikramov",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Iroda Akhmedova",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Веб и мультимедейные технологии (семинар)",
+          "teacher": "Asadbek Ikramov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*40": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теоретическая фонетика английского языка (лекция)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теоретическая фонетика английского языка (семинар)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теоретическая грамматика английского языка (лекция)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теоретическая грамматика английского языка (семинар)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Общая психология (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Общая психология (лекция)",
+          "teacher": "Amina Fadliyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*41": [
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Biznes strategiyaning tamoyillari va tushunchalari (лекция)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Biznes strategiyaning tamoyillari va tushunchalari (семинар)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Финансовый менеджмент (лекция)",
+          "teacher": "Dilrabo Sotiboldiyeva",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Финансовый менеджмент (семинар)",
+          "teacher": "Dilrabo Sotiboldiyeva",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*42": [
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Управление проектами (лекция)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Управление проектами (семинар)",
+          "teacher": "Maftuna Abdiganiyeva",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теория вероятностей и математическая статистика (лекция)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теория вероятностей и математическая статистика (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*43": [
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Сети и системы передачи информации (лекция)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Сети и системы передачи информации (семинар)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*44": [
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Сети и системы передачи информации (лекция)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Сети и системы передачи информации (семинар)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*45": [
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Сети и системы передачи информации (лекция)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Сети и системы передачи информации (семинар)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*46": [
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Сети и системы передачи информации (лекция)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Сети и системы передачи информации (семинар)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*47": [
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Основы программирования (лекция)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы программирования (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Веб- и мультимедийные технологии (семинар)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Математические методы в ИТ (семинар)",
+          "teacher": "Ulug'bek Ruziyev",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Веб- и мультимедийные технологии (лекция)",
+          "teacher": "Shoxrux Cho'lliyev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Математические методы в ИТ (лекция)",
+          "teacher": "Muhammad Subhonov",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*48": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теоретическая фонетика английского языка (лекция)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Umumiy psixologiya (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теоретическая фонетика английского языка (семинар)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теоретическая грамматика английского языка (лекция)",
+          "teacher": "Gulrukh Azamatova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теоретическая грамматика английского языка (семинар)",
+          "teacher": "Gulrukh Azamatova",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Umumiy psixologiya (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*49": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теоретическая фонетика английского языка (лекция)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теоретическая грамматика английского языка (семинар)",
+          "teacher": "Gulrukh Azamatova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Umumiy psixologiya (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теоретическая грамматика английского языка (лекция)",
+          "teacher": "Gulrukh Azamatova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теоретическая фонетика английского языка (семинар)",
+          "teacher": "N. Chakkanova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Umumiy psixologiya (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*50": [
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Продвинутая аналитика данных (лекция)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Продвинутая аналитика данных (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Информационные системы управления 2 (семинар)",
+          "teacher": "Aajaz Ahmad",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационные системы управления 2 (лекция)",
+          "teacher": "Aajaz Ahmad",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*51": [
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Бизнес-право для менеджеров (лекция)",
+          "teacher": "Kamola Batirova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Бизнес-право для менеджеров (семинар)",
+          "teacher": "Kamola Batirova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Стратегическое управление человеческими ресурсами (лекция)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Стратегическое управление человеческими ресурсами (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Бухгалтерский Учет для Менеджеров и приниятие решений (лекция)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Бухгалтерский Учет для Менеджеров и приниятие решений (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      []
+    ],
+    "*52": [
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Программная инженерия (лекция)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Программная инженерия (семинар)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Практическое программирование на Java (Ф)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Криптографические методы защиты (лекция)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Криптографические методы защиты (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Безопасность программного обеспечения (лекция)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Безопасность программного обеспечения (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*53": [
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Интернет вещей и робототехника (семинар)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Интернет вещей и робототехника (лекция)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Расширенные компьютерные сети (лекция)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Расширенные компьютерные сети (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      []
+    ],
+    "*54": [
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Направления современного языкознания (лекция)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Стилистика русского языка (семинар)",
+          "teacher": "Nazokat Usmanova",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Стилистика английского языка (семинар)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Стилистика русского языка (лекция)",
+          "teacher": "Nazokat Usmanova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Стилистика английского языка (лекция)",
+          "teacher": "Shaxzoda Karaketova",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Направления современного языкознания (семинар)",
+          "teacher": "Nilufar Jurayeva",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*55": [
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Измерение эффективности бизнеса (лекция)",
+          "teacher": "Aziza Kadirbayeva",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Измерение эффективности бизнеса (семинар)",
+          "teacher": "Aziza Kadirbayeva",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Корпоративное и бизнес-право (лекция)",
+          "teacher": "Kamola Batirova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Корпоративное и бизнес-право (семинар)",
+          "teacher": "Kamola Batirova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Рынки ценных бумаг (лекция)",
+          "teacher": "Dilrabo Sotiboldiyeva",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Рынки ценных бумаг (семинар)",
+          "teacher": "Dilrabo Sotiboldiyeva",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*56": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Инклюзивное образование. Госпитальная педагогика (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Методика преподавания предмета воспитания (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методика преподавания предмета воспитания (семинар)",
+          "teacher": "M. Shodiyeva",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Инклюзивное образование. Госпитальная педагогика (лекция)",
+          "teacher": "Amina Fadliyeva",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Dinshunoslik (лекция)",
+          "teacher": "Dilnavoz Raximjanova",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Dinshunoslik (семинар)",
+          "teacher": "Dilnavoz Raximjanova",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*57": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Расширенные компьютерные сети (лекция)",
+          "teacher": "Bakhtiyor Murodullayev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Расширенные компьютерные сети (семинар)",
+          "teacher": "Bakhtiyor Murodullayev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Интернет вещей и робототехника (лекция)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Интернет вещей и робототехника (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Создание веб-проекта 10 (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Ilg'or ma'lumotlar bazasini boshqarish tizimlari 8-15 неделя (лекция)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Ilg'or ma'lumotlar bazasini boshqarish tizimlari 8-15 неделя (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*58": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Инвестиционный анализ (семинар)",
+          "teacher": "Umid Nazarkulov",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Корпоративная отчетность (лекция)",
+          "teacher": "Shaxnoza Xolbutayeva",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Корпоративная отчетность (семинар)",
+          "teacher": "Shaxnoza Xolbutayeva",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Инвестиционный анализ (лекция)",
+          "teacher": "Umid Nazarkulov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Глобальные финансы и стратегия (семинар)",
+          "teacher": "Rasul Shavkatovich Salayev",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Глобальные финансы и стратегия (лекция)",
+          "teacher": "Rasul Shavkatovich Salayev",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*59": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Sherzod Zufarov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Nodir Xodjayev",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Nodir Xodjayev",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Nodir Xodjayev",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Sherzod Zufarov",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Nodir Xodjayev",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*60": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Sherzod Zufarov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Nodir Xodjayev",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Nodir Xodjayev",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Nodir Xodjayev",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Nodir Xodjayev",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*61": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Прагматические аспекты педагогики (лекция)",
+          "teacher": "A. Satib-aldiyev",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Nodir Xodjayev",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (семинар)",
+          "teacher": "A. Satib-aldiyev",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Nodir Xodjayev",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Реформы в системе образования в Стратегии развития Нового Узбекистана (лекция)",
+          "teacher": "Asal Sharipova",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Реформы в системе образования в Стратегии развития Нового Узбекистана (семинар)",
+          "teacher": "Asal Sharipova",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*62": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Корпоративная отчетность (лекция)",
+          "teacher": "Shaxnoza Xolbutayeva",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Глобальные финансы и стратегия (лекция)",
+          "teacher": "Gulsanam Boyqo'ziyeva",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Глобальные финансы и стратегия (семинар)",
+          "teacher": "Gulsanam Boyqo'ziyeva",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Корпоративная отчетность (семинар)",
+          "teacher": "Shaxnoza Xolbutayeva",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Инвестиционный анализ (лекция)",
+          "teacher": "Umid Nazarkulov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Инвестиционный анализ (семинар)",
+          "teacher": "Umid Nazarkulov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*63": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Основы науки о данных (семинар)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Основы науки о данных (лекция)",
+          "teacher": "Furkatbek Nurjanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Управление инновациями и проектами (лекция)",
+          "teacher": "Bakhtiyor Murodullayev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Управление инновациями и проектами (семинар)",
+          "teacher": "Bakhtiyor Murodullayev",
+          "room": "Computer room 218",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "N. Tolibov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "N. Tolibov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*64": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Otabek Raxmatov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*65": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "213",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Otabek Raxmatov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*66": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Otabek Raxmatov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*67": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Otabek Raxmatov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "A. Satib-aldiyev",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*68": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Sherzod Zufarov",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Sherzod Zufarov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*69": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Sherzod Zufarov",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "Gavhar Latipova",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Sherzod Zufarov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*70": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "Dilnavoz Raximjanova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "N. Tolibov",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Durdona Avazova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Sherzod Zufarov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*71": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (семинар)",
+          "teacher": "A. Satib-aldiyev",
+          "room": "214",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Maqsud Baydjanov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Лидерство в образовательной организации (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Теория управления в образовании (лекция)",
+          "teacher": "Sherzod Zufarov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Лидерство в образовательной организации (семинар)",
+          "teacher": "N. Tolibov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*72": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (семинар)",
+          "teacher": "Otabek Raxmatov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Прагматические аспекты педагогики (семинар)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "209",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*73": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Прагматические аспекты педагогики (семинар)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (семинар)",
+          "teacher": "Gulrukh Azamatova",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Gulrukh Azamatova",
+          "room": "114",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*74": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "Dilnavoz Raximjanova",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Прагматические аспекты педагогики (семинар)",
+          "teacher": "Dilnavoz Raximjanova",
+          "room": "112",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (семинар)",
+          "teacher": "Durdona Avazova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*75": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Прагматические аспекты педагогики (семинар)",
+          "teacher": "Amina Fadliyeva",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "N. Tolibov",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (семинар)",
+          "teacher": "Durdona Avazova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*76": [
+      [],
+      [],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Методология научного исследования (семинар)",
+          "teacher": "N. Tolibov",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (лекция)",
+          "teacher": "Zuhra Abdurahmonova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Методология научного исследования (лекция)",
+          "teacher": "Durdona Avazova",
+          "room": "210",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (лекция)",
+          "teacher": "Otabek Raxmatov",
+          "room": "Актовый зал",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Реформы системы образования в Стратегии развития Нового Узбекистана (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Прагматические аспекты педагогики (семинар)",
+          "teacher": "Rauf Bekbayev",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*77": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*78": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*79": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*80": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*81": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*82": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*83": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*84": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "*85": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Принятие финансовых решений (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Управление бизнес-информацией и анализ данных (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "111",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Управление бизнес-информацией и анализ данных (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Управление бизнес-информацией и анализ данных (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "107",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Управление бизнес-информацией и анализ данных (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Принятие финансовых решений (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Принятие финансовых решений (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Принятие финансовых решений (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Стратегическое управление человеческими ресурсами (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Стратегическое управление человеческими ресурсами (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Управление бизнес-информацией и анализ данных (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Управление бизнес-информацией и анализ данных (семинар)",
+          "teacher": "Shavkat Mamatov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Стратегическое управление человеческими ресурсами (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Стратегическое управление человеческими ресурсами (семинар)",
+          "teacher": "Nigora Ashurmetova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      []
+    ],
+    "*86": [
+      [],
+      [],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Информационная безопасность (семинар)",
+          "teacher": "Elena Kim",
+          "room": "212",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Информационная безопасность (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Информационная безопасность (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Информационная безопасность (семинар)",
+          "teacher": "Elena Kim",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Интернет вещей и робототехника (семинар)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Интернет вещей и робототехника (семинар)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Интернет вещей и робототехника (семинар)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Интернет вещей и робототехника (семинар)",
+          "teacher": "Shamil Mukhsinov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "1",
+          "start": "08:30",
+          "end": "09:50",
+          "subject": "Расширенная аналитика данных (семинар)",
+          "teacher": "Sarvar Usmanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Расширенная аналитика данных (семинар)",
+          "teacher": "Sarvar Usmanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Расширенная аналитика данных (семинар)",
+          "teacher": "Sarvar Usmanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Расширенная аналитика данных (семинар)",
+          "teacher": "Sarvar Usmanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Расширенная аналитика данных (семинар)",
+          "teacher": "Sarvar Usmanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Расширенная аналитика данных (семинар)",
+          "teacher": "Sarvar Usmanov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*87": [
+      [
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Biznes ma'lumotlarini boshqarish va tahlil (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Inson resurslarini strategik boshqarish (семинар)",
+          "teacher": "Bekmurod Allamurodov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Inson resurslarini strategik boshqarish (семинар)",
+          "teacher": "Bekmurod Allamurodov",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Moliyaviy qarorlar qabul qilish (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Moliyaviy qarorlar qabul qilish (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "6",
+          "start": "16:30",
+          "end": "17:50",
+          "subject": "Biznes ma'lumotlarini boshqarish va tahlil (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "108",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Biznes ma'lumotlarini boshqarish va tahlil (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Biznes ma'lumotlarini boshqarish va tahlil (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "110",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Inson resurslarini strategik boshqarish (семинар)",
+          "teacher": "Bekmurod Allamurodov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Inson resurslarini strategik boshqarish (семинар)",
+          "teacher": "Bekmurod Allamurodov",
+          "room": "211",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Moliyaviy qarorlar qabul qilish (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Moliyaviy qarorlar qabul qilish (семинар)",
+          "teacher": "Nargiza Xojanzarova",
+          "room": "106",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ],
+    "*88": [
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Kengaytirilgan ma'lumotlar tahlili (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Kengaytirilgan ma'lumotlar tahlili (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 219",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [],
+      [],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "220",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Kengaytirilgan ma'lumotlar tahlili (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Kengaytirilgan ma'lumotlar tahlili (семинар)",
+          "teacher": "Farxod Makhkamov",
+          "room": "Computer room 217",
+          "group": "",
+          "weeks": "1"
+        }
+      ],
+      [
+        {
+          "period": "2",
+          "start": "10:00",
+          "end": "11:20",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "3",
+          "start": "11:30",
+          "end": "12:50",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "4",
+          "start": "13:30",
+          "end": "14:50",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        },
+        {
+          "period": "5",
+          "start": "15:00",
+          "end": "16:20",
+          "subject": "Narsalar interneti va robototexnika (семинар)",
+          "teacher": "Dilmurod Normurodov",
+          "room": "Computer room 129",
+          "group": "",
+          "weeks": "1"
+        }
+      ]
+    ]
+  },
+  "updated_at": "13.12.2026 22:15"
+}
