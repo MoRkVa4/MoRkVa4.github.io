@@ -8,12 +8,14 @@ const connectionStatus = document.querySelector("#connection-status");
 const versionLine = document.querySelector("#version");
 const nextTitle = document.querySelector("#next-title");
 const nextDetail = document.querySelector("#next-detail");
+const SCHEDULE_REFRESH_INTERVAL_MS = 90 * 60 * 1000;
 
 let data;
 let currentSchedule;
 let currentDay = 0;
 let todayOnly = false;
 let installPrompt;
+let lastScheduleRefresh = 0;
 
 const weekdayPrefixes = [
   ["понедель", "dushan", "monday", "mon"],
@@ -282,38 +284,58 @@ function downloadCalendar() {
   setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
 }
 
+function applySchedule(payload, response, preferredGroupId) {
+  const updatedData = validateSchedule(payload);
+  if (!updatedData.groups.length) throw new Error("В расписании пока нет групп.");
+  data = updatedData;
+
+  const hadSchedule = Boolean(currentSchedule);
+  groupSelect.replaceChildren();
+  data.groups.forEach((group) => {
+    const option = document.createElement("option");
+    option.value = group.id;
+    option.textContent = group.name;
+    groupSelect.append(option);
+  });
+
+  const preferredGroupIds = Array.isArray(preferredGroupId) ? preferredGroupId : [preferredGroupId];
+  const selected = data.groups.find((group) => preferredGroupIds.includes(group.id)) || data.groups[0];
+  groupSelect.value = selected.id;
+  currentSchedule = {
+    ...selected,
+    days: data.days,
+    lessons: data.schedules[selected.id] || []
+  };
+
+  const todayIndex = data.days.findIndex((day, index) => weekdayIndex(day, index) === tashkentNow().weekday);
+  if (!hadSchedule || currentDay >= data.days.length) currentDay = todayIndex >= 0 ? todayIndex : 0;
+  versionLine.textContent = data.updated_at ? `Обновлено ${data.updated_at}` : "Время обновления неизвестно";
+  versionLine.title = data.timetable || "";
+  updateConnectionStatus(response.headers.get("X-Schedule-Offline") === "true");
+  renderLessons();
+  updateNextClass();
+  lastScheduleRefresh = Date.now();
+  try { localStorage.setItem("tiue-group", selected.id); } catch (error) { console.warn("Could not save selected group", error); }
+}
+
+async function refreshSchedule(preferredGroupId = groupSelect.value) {
+  const response = await fetch("./schedule.json", {cache: "no-cache"});
+  if (!response.ok) throw new Error(`schedule.json: HTTP ${response.status}`);
+  applySchedule(await response.json(), response, preferredGroupId);
+}
+
+function reportRefreshError(error) {
+  console.error("Could not refresh schedule", error);
+  connectionStatus.textContent = "Не удалось обновить расписание. Показана последняя загруженная версия.";
+  connectionStatus.hidden = false;
+}
+
 async function start() {
   try {
-    const response = await fetch("./schedule.json", {cache: "no-cache"});
-    if (!response.ok) throw new Error(`schedule.json: HTTP ${response.status}`);
-    data = validateSchedule(await response.json());
-    if (!data.groups.length) throw new Error("В расписании пока нет групп.");
-    data.groups.forEach((group) => {
-      const option = document.createElement("option");
-      option.value = group.id;
-      option.textContent = group.name;
-      groupSelect.append(option);
-    });
     const requested = new URLSearchParams(location.search).get("group_id");
     let saved;
     try { saved = localStorage.getItem("tiue-group"); } catch (error) { console.warn("Local storage is unavailable", error); }
-    const initial = data.groups.find((group) => group.id === requested)
-      || data.groups.find((group) => group.id === saved)
-      || data.groups[0];
-    groupSelect.value = initial.id;
-    currentSchedule = {
-      ...initial,
-      days: data.days,
-      lessons: data.schedules[initial.id] || []
-    };
-    const todayIndex = data.days.findIndex((day, index) => weekdayIndex(day, index) === tashkentNow().weekday);
-    currentDay = todayIndex >= 0 ? todayIndex : 0;
-    versionLine.textContent = data.updated_at ? `Обновлено ${data.updated_at}` : "Время обновления неизвестно";
-    versionLine.title = data.timetable || "";
-    updateConnectionStatus(response.headers.get("X-Schedule-Offline") === "true");
-    renderLessons();
-    updateNextClass();
-    try { localStorage.setItem("tiue-group", initial.id); } catch (error) { console.warn("Could not save selected group", error); }
+    await refreshSchedule([requested, saved, groupSelect.value].filter(Boolean));
 
     groupSelect.addEventListener("change", () => {
       const group = data.groups.find((item) => item.id === groupSelect.value);
@@ -333,6 +355,12 @@ async function start() {
     });
     document.querySelector("#calendar-button").addEventListener("click", downloadCalendar);
     setInterval(updateNextClass, 60_000);
+    setInterval(() => refreshSchedule().catch(reportRefreshError), SCHEDULE_REFRESH_INTERVAL_MS);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && Date.now() - lastScheduleRefresh >= SCHEDULE_REFRESH_INTERVAL_MS) {
+        refreshSchedule().catch(reportRefreshError);
+      }
+    });
   } catch (error) {
     showError(error);
   }
