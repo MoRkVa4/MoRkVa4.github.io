@@ -73,7 +73,6 @@ class _IPv4HTTPSHandler(HTTPSHandler):
 			_IPv4HTTPSConnection,
 			request,
 			context=self._context,
-			check_hostname=self._check_hostname,
 		)
 
 
