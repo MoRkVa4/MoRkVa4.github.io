@@ -4,8 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 0,3,6,9,12,15,18,21 * * *"
-    - cron: "47 1,4,7,10,13,16,19,22 * * *"
+    - cron: "13 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -37,7 +36,17 @@ jobs:
 
       - name: Refresh static schedule data
         id: refresh-schedule
-        run: python scripts/export_schedule.py --output schedule.json
+        run: |
+          for attempt in 1 2 3; do
+            if python scripts/export_schedule.py --output schedule.json; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Schedule refresh attempt $attempt failed; retrying."
+              sleep 15
+            fi
+          done
+          exit 1
         continue-on-error: true
 
       - name: Report schedule refresh failure
@@ -46,7 +55,20 @@ jobs:
 
       - name: Commit schedule changes
         run: |
-          if ! git diff --quiet -- schedule.json; then
+          schedule_changed="$(python - <<'PY'
+          import json
+          import subprocess
+
+          previous = json.loads(subprocess.check_output(["git", "show", "HEAD:schedule.json"], text=True))
+          with open("schedule.json", encoding="utf-8") as schedule_file:
+              current = json.load(schedule_file)
+
+          previous.pop("checked_at", None)
+          current.pop("checked_at", None)
+          print("true" if previous != current else "false")
+          PY
+          )"
+          if [ "$schedule_changed" = "true" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add schedule.json

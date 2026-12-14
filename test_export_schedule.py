@@ -26,12 +26,15 @@ class ScheduleExportTests(unittest.TestCase):
 				"days": self.snapshot.days,
 				"schedules": self.snapshot.schedules,
 				"updated_at": "01.01.2026 12:00",
+				"checked_at": "2026-01-01T12:00:00+05:00",
 			}), encoding="utf-8")
 
 			with patch("scripts.export_schedule.fetch_current_schedule", return_value=self.snapshot):
 				export_schedule(output)
 
-			self.assertEqual(json.loads(output.read_text(encoding="utf-8"))["updated_at"], "01.01.2026 12:00")
+			result = json.loads(output.read_text(encoding="utf-8"))
+			self.assertEqual(result["updated_at"], "01.01.2026 12:00")
+			self.assertNotEqual(result["checked_at"], "2026-01-01T12:00:00+05:00")
 
 	def test_updates_time_when_schedule_changes(self) -> None:
 		with tempfile.TemporaryDirectory() as directory:
@@ -42,12 +45,15 @@ class ScheduleExportTests(unittest.TestCase):
 				"days": self.snapshot.days,
 				"schedules": {"group-1": [[{"subject": "Старое занятие"}]]},
 				"updated_at": "01.01.2026 12:00",
+				"checked_at": "2026-01-01T12:00:00+05:00",
 			}), encoding="utf-8")
 
 			with patch("scripts.export_schedule.fetch_current_schedule", return_value=self.snapshot):
 				export_schedule(output)
 
-			self.assertNotEqual(json.loads(output.read_text(encoding="utf-8"))["updated_at"], "01.01.2026 12:00")
+			result = json.loads(output.read_text(encoding="utf-8"))
+			self.assertNotEqual(result["updated_at"], "01.01.2026 12:00")
+			self.assertNotEqual(result["checked_at"], "2026-01-01T12:00:00+05:00")
 
 
 if __name__ == "__main__":

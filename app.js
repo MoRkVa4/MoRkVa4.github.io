@@ -7,7 +7,7 @@ const connectionStatus = document.querySelector("#connection-status");
 const versionLine = document.querySelector("#version");
 const nextTitle = document.querySelector("#next-title");
 const nextDetail = document.querySelector("#next-detail");
-const SCHEDULE_REFRESH_INTERVAL_MS = 90 * 60 * 1000;
+const SCHEDULE_REFRESH_INTERVAL_MS = 30 * 60 * 1000;
 
 let data;
 let currentSchedule;
@@ -214,7 +214,20 @@ function applySchedule(payload, response, preferredGroupId) {
 
   const todayIndex = data.days.findIndex((day, index) => weekdayIndex(day, index) === tashkentNow().weekday);
   if (!hadSchedule || currentDay >= data.days.length) currentDay = todayIndex >= 0 ? todayIndex : 0;
-  versionLine.textContent = data.updated_at ? `Обновлено ${data.updated_at}` : "Время обновления неизвестно";
+  const checkedAt = data.checked_at ? new Date(data.checked_at) : null;
+  const checkedLabel = checkedAt && !Number.isNaN(checkedAt.getTime())
+    ? new Intl.DateTimeFormat("ru-RU", {
+      timeZone: TIME_ZONE,
+      day: "2-digit",
+      month: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit"
+    }).format(checkedAt)
+    : null;
+  versionLine.textContent = [
+    data.updated_at ? `Расписание изменено ${data.updated_at}` : "Время изменения неизвестно",
+    checkedLabel ? `источник проверен ${checkedLabel}` : null
+  ].filter(Boolean).join(" · ");
   versionLine.title = data.timetable || "";
   updateConnectionStatus(response.headers.get("X-Schedule-Offline") === "true");
   renderLessons();

@@ -17,6 +17,7 @@ from task import fetch_current_schedule
 
 def export_schedule(output_path: Path) -> None:
 	snapshot = fetch_current_schedule()
+	now = datetime.now(ZoneInfo("Asia/Tashkent"))
 	payload = {
 		"timetable": snapshot.timetable_name,
 		"groups": snapshot.groups,
@@ -32,9 +33,10 @@ def export_schedule(output_path: Path) -> None:
 		if all(previous.get(key) == value for key, value in payload.items()):
 			payload["updated_at"] = previous.get("updated_at", "")
 		else:
-			payload["updated_at"] = datetime.now(ZoneInfo("Asia/Tashkent")).strftime("%d.%m.%Y %H:%M")
+			payload["updated_at"] = now.strftime("%d.%m.%Y %H:%M")
 	else:
-		payload["updated_at"] = datetime.now(ZoneInfo("Asia/Tashkent")).strftime("%d.%m.%Y %H:%M")
+		payload["updated_at"] = now.strftime("%d.%m.%Y %H:%M")
+	payload["checked_at"] = now.isoformat(timespec="seconds")
 
 	output_path.parent.mkdir(parents=True, exist_ok=True)
 	output_path.write_text(
