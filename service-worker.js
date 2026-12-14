@@ -1,4 +1,4 @@
-const CACHE_NAME = "tiue-static-v1";
+const CACHE_NAME = "tiue-static-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -13,7 +13,9 @@ const APP_SHELL = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
+      .then((cache) => cache.addAll(APP_SHELL.map((path) =>
+        new Request(new URL(path, self.registration.scope), {cache: "reload"})
+      )))
       .then(() => self.skipWaiting())
   );
 });
@@ -42,7 +44,7 @@ self.addEventListener("fetch", (event) => {
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     try {
-      const response = await fetch(request);
+      const response = await fetch(request, {cache: "no-cache"});
       if (response.ok) await cache.put(request, response.clone());
       return response;
     } catch (error) {
