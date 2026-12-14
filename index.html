@@ -18,11 +18,6 @@
       <div class="header-top">
         <div class="brand"><span class="brand-mark" aria-hidden="true">T</span><span>TIUE · STUDENT</span></div>
         <div class="header-actions">
-          <a class="contact-link" href="https://t.me/morkva_aa" target="_blank" rel="noopener noreferrer" aria-label="Связаться с администратором" title="Связаться с администратором">
-            <span class="contact-icon" aria-hidden="true">↗</span>
-            <span class="contact-label-full">Связаться с администратором</span>
-            <span class="contact-label-compact">Администратор</span>
-          </a>
           <button class="install-button" id="install-button" type="button" hidden>Установить</button>
         </div>
       </div>
@@ -30,7 +25,6 @@
         <p class="eyebrow">Ваш учебный день</p>
         <h1>Расписание занятий</h1>
         <p>Всё важное о занятиях вашей группы — в одном месте.</p>
-        <p class="holiday-note"><span aria-hidden="true">✦</span> С наступающим Новым годом! <span aria-hidden="true">✦</span></p>
       </div>
     </div>
     <div class="snow-accumulation" aria-hidden="true">
@@ -43,23 +37,18 @@
       <label for="group-select">Учебная группа
         <select id="group-select" aria-label="Выберите учебную группу"></select>
       </label>
-      <button class="calendar-button" id="calendar-button" type="button">Добавить в календарь (.ics)</button>
     </section>
-    <section class="student-tools" aria-label="Быстрый доступ к расписанию">
+    <section class="student-tools" aria-label="Ближайшее занятие">
       <article class="next-class" aria-live="polite">
         <p class="tool-eyebrow">Следующая пара</p>
         <p class="next-title" id="next-title">Загружаем расписание…</p>
         <p class="next-detail" id="next-detail"></p>
       </article>
-      <label class="search-box" for="schedule-search">
-        <span aria-hidden="true">⌕</span>
-        <input id="schedule-search" type="search" placeholder="Предмет, преподаватель или аудитория" autocomplete="off">
-      </label>
     </section>
     <p class="connection-status" id="connection-status" role="status" aria-live="polite" hidden></p>
     <p class="version" id="version" aria-live="polite">Загрузка расписания…</p>
     <nav id="days" aria-label="Дни недели">
-      <button class="today-button" id="today-button" type="button" aria-pressed="false">Сегодня</button>
+      <button class="today-button" id="today-button" type="button" aria-label="Сегодня" aria-pressed="false"><span class="day-label-full">Сегодня</span><span class="day-label-compact">Сег.</span></button>
     </nav>
     <section class="lessons" id="lessons" aria-live="polite"></section>
     <footer>Источник расписания: <a href="https://tiue.edupage.org/timetable/" target="_blank" rel="noopener noreferrer">TIUE EduPage</a></footer>

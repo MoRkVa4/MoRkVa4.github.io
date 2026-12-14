@@ -2,7 +2,6 @@ const TIME_ZONE = "Asia/Tashkent";
 const groupSelect = document.querySelector("#group-select");
 const daysNav = document.querySelector("#days");
 const lessonsSection = document.querySelector("#lessons");
-const searchInput = document.querySelector("#schedule-search");
 const todayButton = document.querySelector("#today-button");
 const connectionStatus = document.querySelector("#connection-status");
 const versionLine = document.querySelector("#version");
@@ -26,6 +25,7 @@ const weekdayPrefixes = [
   ["суббот", "shanba", "saturday", "sat"],
   ["воскрес", "yakshan", "sunday", "sun"]
 ];
+const weekdayShortNames = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
 
 function weekdayIndex(name, fallback) {
   const normalized = String(name || "").trim().toLocaleLowerCase("ru-RU");
@@ -133,8 +133,16 @@ function renderLessons() {
   currentSchedule.days.forEach((day, index) => {
     const button = document.createElement("button");
     button.type = "button";
-    button.textContent = day;
-    button.classList.toggle("active", !searchInput.value.trim() && !todayOnly && index === currentDay);
+    button.setAttribute("aria-label", day);
+    button.title = day;
+    const fullLabel = document.createElement("span");
+    fullLabel.className = "day-label-full";
+    fullLabel.textContent = day;
+    const compactLabel = document.createElement("span");
+    compactLabel.className = "day-label-compact";
+    compactLabel.textContent = weekdayShortNames[weekdayIndex(day, index)] || day.slice(0, 2);
+    button.append(fullLabel, compactLabel);
+    button.classList.toggle("active", !todayOnly && index === currentDay);
     button.hidden = todayOnly && currentDay >= 0 && index !== currentDay;
     button.addEventListener("click", () => {
       currentDay = index;
@@ -147,43 +155,19 @@ function renderLessons() {
   todayButton.setAttribute("aria-pressed", String(todayOnly));
   lessonsSection.replaceChildren();
 
-  const query = searchInput.value.trim().toLocaleLowerCase("ru-RU");
-  const now = tashkentNow();
-  const items = query
-    ? currentSchedule.lessons.flatMap((lessons, dayIndex) => lessons
-      .filter((lesson) => [lesson.subject, lesson.teacher, lesson.room, lesson.group]
-        .some((value) => String(value || "").toLocaleLowerCase("ru-RU").includes(query)))
-      .map((lesson) => ({
-        lesson,
-        day: currentSchedule.days[dayIndex],
-        daysUntil: (weekdayIndex(currentSchedule.days[dayIndex], dayIndex) - now.weekday + 7) % 7
-      })))
-      .sort((a, b) => a.daysUntil - b.daysUntil || a.lesson.start.localeCompare(b.lesson.start))
-    : todayOnly && currentDay < 0
-      ? []
-      : (currentSchedule.lessons[currentDay] || []).map((lesson) => ({lesson, day: "", daysUntil: 0}));
+  const items = todayOnly && currentDay < 0 ? [] : currentSchedule.lessons[currentDay] || [];
 
   if (!items.length) {
     const empty = document.createElement("p");
     empty.className = "empty";
-    empty.textContent = query
-      ? "По запросу ничего не найдено."
-      : todayOnly
-        ? "На сегодня занятий по расписанию нет."
-        : "На этот день занятий нет.";
+    empty.textContent = todayOnly ? "На сегодня занятий по расписанию нет." : "На этот день занятий нет.";
     lessonsSection.append(empty);
     return;
   }
 
-  items.forEach(({lesson, day, daysUntil}) => {
+  items.forEach((lesson) => {
     const card = document.createElement("article");
     card.className = "lesson";
-    if (day) {
-      const dayLabel = document.createElement("p");
-      dayLabel.className = "lesson-day";
-      dayLabel.textContent = daysUntil === 0 ? `Сегодня · ${day}` : daysUntil === 1 ? `Завтра · ${day}` : day;
-      card.append(dayLabel);
-    }
     const head = document.createElement("div");
     head.className = "lesson-head";
     const subject = document.createElement("h2");
@@ -203,85 +187,6 @@ function renderLessons() {
       });
     lessonsSection.append(card);
   });
-}
-
-function escapeIcal(value) {
-  return String(value || "")
-    .replace(/\\/g, "\\\\")
-    .replace(/\r\n|\n|\r/g, "\\n")
-    .replace(/,/g, "\\,")
-    .replace(/;/g, "\\;");
-}
-
-function utcIcalDate(localDate, time) {
-  const [year, month, day] = localDate.split("-").map(Number);
-  const [hours, minutes] = time.split(":").map(Number);
-  const utc = new Date(Date.UTC(year, month - 1, day, hours - 5, minutes));
-  return `${utc.getUTCFullYear()}${String(utc.getUTCMonth() + 1).padStart(2, "0")}${String(utc.getUTCDate()).padStart(2, "0")}T${String(utc.getUTCHours()).padStart(2, "0")}${String(utc.getUTCMinutes()).padStart(2, "0")}00Z`;
-}
-
-function addDays(date, count) {
-  const [year, month, day] = date.split("-").map(Number);
-  const next = new Date(Date.UTC(year, month - 1, day + count));
-  return `${next.getUTCFullYear()}-${String(next.getUTCMonth() + 1).padStart(2, "0")}-${String(next.getUTCDate()).padStart(2, "0")}`;
-}
-
-function downloadCalendar() {
-  const group = data.groups.find((item) => item.id === groupSelect.value);
-  if (!group || !currentSchedule) return;
-  const now = tashkentNow();
-  const today = now.date;
-  const untilDate = addDays(today, 90);
-  const lines = [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//TIUE Student Schedule//RU",
-    "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:${escapeIcal(`Расписание ${group.name}`)}`
-  ];
-
-  currentSchedule.lessons.forEach((lessons, dayIndex) => {
-    const weekday = weekdayIndex(currentSchedule.days[dayIndex], dayIndex);
-    if (weekday < 0 || weekday > 6) return;
-    let firstDate = today;
-    const daysAhead = (weekday - now.weekday + 7) % 7;
-    firstDate = addDays(today, daysAhead);
-    lessons.forEach((lesson, lessonIndex) => {
-      if (!/^\d{2}:\d{2}$/.test(lesson.start) || !/^\d{2}:\d{2}$/.test(lesson.end)) return;
-      let eventDate = firstDate;
-      if (eventDate === today && Number(lesson.start.slice(0, 2)) * 60 + Number(lesson.start.slice(3)) <= now.minutes) {
-        eventDate = addDays(eventDate, 7);
-      }
-      if (eventDate > untilDate) return;
-      let endDate = eventDate;
-      if (lesson.end <= lesson.start) endDate = addDays(eventDate, 1);
-      const description = [
-        data.timetable,
-        lesson.teacher && `Преподаватель: ${lesson.teacher}`,
-        lesson.group && `Подгруппа: ${lesson.group}`,
-        lesson.weeks && `Недели по EduPage: ${lesson.weeks}`
-      ].filter(Boolean).join("\n");
-      lines.push(...[
-        "BEGIN:VEVENT",
-        `UID:${encodeURIComponent(group.id)}-${dayIndex}-${lessonIndex}@tiue-schedule`,
-        `DTSTAMP:${utcIcalDate(today, `${String(Math.floor(now.minutes / 60)).padStart(2, "0")}:${String(now.minutes % 60).padStart(2, "0")}`)}`,
-        `DTSTART:${utcIcalDate(eventDate, lesson.start)}`,
-        `DTEND:${utcIcalDate(endDate, lesson.end)}`,
-        `RRULE:FREQ=WEEKLY;UNTIL:${utcIcalDate(untilDate, "23:59")}`,
-        `SUMMARY:${escapeIcal(lesson.subject)}`,
-        `DESCRIPTION:${escapeIcal(description)}`,
-        lesson.room && `LOCATION:${escapeIcal(lesson.room)}`,
-        "END:VEVENT"
-      ].filter(Boolean));
-    });
-  });
-  lines.push("END:VCALENDAR");
-  const blob = new Blob([`${lines.join("\r\n")}\r\n`], {type: "text/calendar;charset=utf-8"});
-  const link = document.createElement("a");
-  const objectUrl = URL.createObjectURL(blob);
-  link.href = objectUrl;
-  link.download = `tiue-schedule-${group.id.replace(/[^a-zA-Z0-9_-]/g, "_")}.ics`;
-  document.body.append(link);
-  link.click();
-  link.remove();
-  setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
 }
 
 function applySchedule(payload, response, preferredGroupId) {
@@ -344,16 +249,11 @@ async function start() {
       renderLessons();
       updateNextClass();
     });
-    searchInput.addEventListener("input", () => {
-      if (searchInput.value.trim()) todayOnly = false;
-      renderLessons();
-    });
     todayButton.addEventListener("click", () => {
       currentDay = data.days.findIndex((day, index) => weekdayIndex(day, index) === tashkentNow().weekday);
       todayOnly = true;
       renderLessons();
     });
-    document.querySelector("#calendar-button").addEventListener("click", downloadCalendar);
     setInterval(updateNextClass, 60_000);
     setInterval(() => refreshSchedule().catch(reportRefreshError), SCHEDULE_REFRESH_INTERVAL_MS);
     document.addEventListener("visibilitychange", () => {
