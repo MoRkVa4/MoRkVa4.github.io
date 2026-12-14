@@ -9,12 +9,14 @@ from __future__ import annotations
 import argparse
 import hashlib
 import hmac
+import http.client
 import json
 import logging
 import os
 import re
 import secrets
 import sqlite3
+import socket
 import tempfile
 import threading
 import time
@@ -24,7 +26,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
-from urllib.request import Request, urlopen
+from urllib.request import HTTPSHandler, Request, build_opener, urlopen
 from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
@@ -35,6 +37,48 @@ EDUPAGE_HOST = "https://tiue.edupage.org"
 EDUPAGE_TIMETABLE_URL = f"{EDUPAGE_HOST}/timetable/"
 LOCAL_TIMEZONE = ZoneInfo("Asia/Tashkent")
 LOG = logging.getLogger("tiue_schedule")
+
+
+class _IPv4HTTPSConnection(http.client.HTTPSConnection):
+	def connect(self) -> None:
+		addresses = socket.getaddrinfo(self.host, self.port, socket.AF_INET, socket.SOCK_STREAM)
+		last_error: OSError | None = None
+		for family, socket_type, protocol, _, address in addresses:
+			connection = socket.socket(family, socket_type, protocol)
+			try:
+				connection.settimeout(self.timeout)
+				if self.source_address:
+					connection.bind(self.source_address)
+				connection.connect(address)
+				if self._tunnel_host:
+					self.sock = connection
+					self._tunnel()
+					connection = self.sock
+				self.sock = self._context.wrap_socket(
+					connection,
+					server_hostname=self._tunnel_host or self.host,
+				)
+				return
+			except OSError as error:
+				last_error = error
+				connection.close()
+		if last_error:
+			raise last_error
+		raise OSError(f"No IPv4 address found for {self.host}")
+
+
+class _IPv4HTTPSHandler(HTTPSHandler):
+	def https_open(self, request: Request):
+		return self.do_open(
+			_IPv4HTTPSConnection,
+			request,
+			context=self._context,
+			check_hostname=self._check_hostname,
+		)
+
+
+_EDUPAGE_OPENER = build_opener(_IPv4HTTPSHandler())
+
 
 SUBJECT_TRANSLATIONS = {
 	"academic english and study skills": "Академический английский и навыки учебной деятельности",
@@ -155,7 +199,7 @@ def _api_post(endpoint: str, function: str, args: list[object], timeout: float =
 		},
 	)
 	try:
-		with urlopen(request, timeout=timeout) as response:
+		with _EDUPAGE_OPENER.open(request, timeout=timeout) as response:
 			payload = json.loads(response.read().decode("utf-8"))
 	except HTTPError as error:
 		raise RuntimeError(f"EduPage returned HTTP {error.code} for {function}") from error
