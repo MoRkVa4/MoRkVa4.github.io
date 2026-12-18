@@ -5156,7 +5156,7 @@
           "end": "12:50",
           "subject": "Прагматические аспекты педагогики (лекция)",
           "teacher": "Zuhra Abdurahmonova",
-          "room": "106",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5166,7 +5166,7 @@
           "end": "14:50",
           "subject": "Методология научного исследования (лекция)",
           "teacher": "Durdona Avazova",
-          "room": "210",
+          "room": "220",
           "group": "",
           "weeks": "1"
         }
@@ -5216,7 +5216,7 @@
           "end": "12:50",
           "subject": "Прагматические аспекты педагогики (лекция)",
           "teacher": "Zuhra Abdurahmonova",
-          "room": "106",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5226,7 +5226,7 @@
           "end": "14:50",
           "subject": "Методология научного исследования (лекция)",
           "teacher": "Durdona Avazova",
-          "room": "210",
+          "room": "220",
           "group": "",
           "weeks": "1"
         }
@@ -5286,7 +5286,7 @@
           "end": "12:50",
           "subject": "Прагматические аспекты педагогики (лекция)",
           "teacher": "Zuhra Abdurahmonova",
-          "room": "106",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5296,7 +5296,7 @@
           "end": "14:50",
           "subject": "Методология научного исследования (лекция)",
           "teacher": "Durdona Avazova",
-          "room": "210",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5346,7 +5346,7 @@
           "end": "12:50",
           "subject": "Прагматические аспекты педагогики (лекция)",
           "teacher": "Zuhra Abdurahmonova",
-          "room": "106",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5356,7 +5356,7 @@
           "end": "14:50",
           "subject": "Методология научного исследования (лекция)",
           "teacher": "Durdona Avazova",
-          "room": "210",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5426,7 +5426,7 @@
           "end": "12:50",
           "subject": "Прагматические аспекты педагогики (лекция)",
           "teacher": "Zuhra Abdurahmonova",
-          "room": "106",
+          "room": "220",
           "group": "",
           "weeks": "1"
         },
@@ -5436,7 +5436,7 @@
           "end": "14:50",
           "subject": "Методология научного исследования (лекция)",
           "teacher": "Durdona Avazova",
-          "room": "210",
+          "room": "220",
           "group": "",
           "weeks": "1"
         }
@@ -5674,7 +5674,7 @@
           "end": "12:50",
           "subject": "Стратегическое управление человеческими ресурсами (семинар)",
           "teacher": "Nigora Ashurmetova",
-          "room": "220",
+          "room": "106",
           "group": "",
           "weeks": "1"
         },
@@ -6108,5 +6108,6 @@
       ]
     ]
   },
-  "updated_at": "13.12.2026 22:15"
+  "updated_at": "18.12.2026 23:06",
+  "checked_at": "2026-12-18T23:06:22+05:00"
 }
